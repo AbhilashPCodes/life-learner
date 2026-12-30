@@ -1,38 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LifeLearner
 
-## Getting Started
+Ideas on AI, leadership, technology and growth. This repository holds the LifeLearner website.
 
-First, run the development server:
+## Project structure
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+static-site/          Plain HTML, CSS and JavaScript version of the site
+  index.html          Home page
+  articles.html       Articles page (placeholder)
+  about.html          About page (placeholder)
+  css/styles.css      Styles
+  js/main.js          Small scripts (footer year, navbar on scroll)
+  images/             Images used by the site
+app/                  Next.js version of the site
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Running the static site
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+No install or build step is needed.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+cd static-site
+python3 -m http.server 8080
+```
 
-## Learn More
+Then open http://localhost:8080 in your browser.
 
-To learn more about Next.js, take a look at the following resources:
+## Running the Next.js site
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm install
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Then open http://localhost:3000.
 
-## Deploy on Vercel
+## Google Tag Manager
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# life-learner
-# life-learner
+Both versions use the container `GTM-W9JZR9KV`. The snippet appears in the `<head>` and, as a `<noscript>` fallback, right after `<body>`.
